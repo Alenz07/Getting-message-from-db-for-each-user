@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <div class="chat-container">
+        
+        <!-- Messages Area (scrollable) -->
+        <div class="messages" id="messages">
+            
+            <!-- Left Side Message (Received) -->
+            <div class="message-left">
+                <div class="message-box">
+                    <p>Hello! How can I help you?</p>
+                </div>
+                <span class="timestamp">10:30 AM</span>
+            </div>
+
+            <!-- Right Side Message (Sent) -->
+            <div class="message-right">
+                <div class="message-box">
+                    <p>Hi! I need some assistance.</p>
+                </div>
+                <span class="timestamp">10:31 AM</span>
+            </div>
+
+            <!-- Left Side Message -->
+            <div class="message-left">
+                <div class="message-box">
+                    <p>Sure! What do you need help with?</p>
+                </div>
+                <span class="timestamp">10:31 AM</span>
+            </div>
+
+            <!-- Right Side Message -->
+            <div class="message-right">
+                <div class="message-box">
+                   
+                </div>
+                <span class="timestamp">10:32 AM</span>
+            </div>
+
+            <!-- Left Side Message with longer text -->
+            <div class="message-left">
+                <div class="message-box">
+                    <p>Great! I can help you with that. You can add expenses, view summaries, and get insights on your spending patterns.</p>
+                </div>
+                <span class="timestamp">10:32 AM</span>
+            </div>
+
+            <!-- Right Side Message -->
+            <div class="message-right">
+                <div class="message-box">
+                    <p>Perfect! Let's start.</p>
+                </div>
+                <span class="timestamp">10:33 AM</span>
+            </div>
+
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <form id="messageForm">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Type a message..."
+                    autocomplete="off"
+                >
+                <button type="submit" onclick="sendChats(event)">Send</button>
+            </form>
+        </div>
+    </div>
+    <script src="/chatView.js"></script>
+</body>
+</html>
